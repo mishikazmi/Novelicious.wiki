@@ -1,3 +1,5 @@
+## 
+![Screenshot_20240808-001651](https://github.com/user-attachments/assets/d6955d9f-35a8-4790-a1c3-157fdc9e19dd)
 Welcome to the Novelicious wiki!
 <!DOCTYPE html>
 <html lang="en">
